@@ -131,4 +131,4 @@ Cliente  | Usuário da máquina de vender bilhetes.
 
 ### 1.4.1 Tela principal
 
-(imagem)
+![Tela Principal do Protótipo](https://user-images.githubusercontent.com/41764148/160202469-ea25af92-30f8-4b22-be26-4373a857d4ba.png)
